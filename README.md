@@ -21,3 +21,8 @@ python -m pytest
 
 ## Scope
 Illustrative inputs only. Potential application: conceptual thermal configuration comparison for benign endothermic processes. ML, economic optimization and industrial validation are future work; POLYMATH templates have not been executed.
+
+
+## Version 2 — machine learning benchmark
+
+An independently trained dimensionless synthetic benchmark is now available in [ml/](ml/README.md). 2,000 samples, 400 held out; conversion R² 0.99778, temperature R² 0.99303. This does not validate a surrogate for the four Version 1 configurations. [Open ML notebook in Colab](https://colab.research.google.com/github/foreronicolas2020-cyber/nonisothermal-pfr-simulation/blob/main/notebooks/Reactor_AI_02_ML.ipynb).
