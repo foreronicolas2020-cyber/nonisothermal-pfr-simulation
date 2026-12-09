@@ -1,0 +1,3 @@
+# ML surrogate benchmark
+
+Independent abstract dimensionless hypothetical thermal model. Four dimensionless inputs, two outputs, 2,000 uniformly sampled synthetic cases, fixed seed 42, 80/20 random split. Two HistGradientBoostingRegressor models. Baseline is training target mean. Actual test metrics in metrics.json. Conversion MAE 0.00656, R² 0.99778; dimensionless temperature MAE 0.00452, R² 0.99303. No claim of validation on V1 configurations, real plants, extrapolation, or speedup. Run `python ml/train_surrogate.py` after installing scikit-learn and base requirements. Future: grouped and out-of-domain tests, timing, uncertainty, dashboard and cost optimization.
