@@ -1,0 +1,27 @@
+Hypothetical reaction: four configurations. Common equations (SI):
+d(X)/d(V) = rate/FA0
+d(T)/d(V) = (Qv-rate*dH)/Cpflow
+X(0)=0
+T(0)=600
+V(0)=0
+V(f)=0.01
+FA0=0.05
+P=200000
+R=8.314
+T0=600
+k0=0.30
+Ea=75000
+dH=65000
+Cpflow=5
+Ua=1500
+Cpa=20
+k=k0*exp(Ea/R*(1/T0-1/T))
+CA=P/(R*T)*(1-X)/(1+X)
+rate=k*CA
+
+Add exactly one case:
+1: Qv=0
+2: Qv=Ua*(750-T)
+3: Qv=Ua*(Ta-T); d(Ta)/d(V)=-Qv/Cpa; Ta(0)=750
+4: Qv=Ua*(Ta-T); d(Ta)/d(V)=Qv/Cpa; Ta(0)=653.86868645; residual=Ta-750
+Enter separate equations on separate lines. Adjust case 4 initial Ta to match final Ta=750. Templates not executed in POLYMATH.
